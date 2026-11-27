@@ -2,15 +2,15 @@
 
 ## Release note 
 
-- [Release note]()
+- [Release note](https://github.com/dhis2/dhis2-emis-docs/blob/main/SEMIS/SEMIS_ReleaseNotes.md)
 
 ## Design
 
-- [Design]()
+- [Design](https://github.com/dhis2/dhis2-emis-docs/blob/main/SEMIS/SEMIS_Design.md)
 
 ## Installation
 
-- [Installation guide]()
+- [Installation guide](https://github.com/dhis2/dhis2-emis-docs/blob/main/SEMIS/SEMIS_ConfigManual.md)
 
 ## Metadata reference
 
