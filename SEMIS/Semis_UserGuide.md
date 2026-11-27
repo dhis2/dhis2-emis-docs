@@ -1,6 +1,6 @@
 # SEMIS end-user manual: individual Tracker data capture (web) { #semis_web_user_manual }
 
-**SEMIS version:** 2.1
+**SEMIS version:** 2.1.0
 
 ## Introduction { #semis_web_introduction }
 
@@ -41,18 +41,18 @@ Your administrator must install the SEMIS app and configure access and the requi
 1. Click your user account initials in the top-right corner.
 2. Select **Log out**.
 
-![Log out: reference image](SEMISimages/02_log_out.png)
+![Log out: reference image](SEMISimages/02_log_out.png){ width=50% }
 
 ## Open SEMIS { #semis_web_navigation }
 
 1. After logging in, open the **App Menu** in the top-right corner of DHIS2.
 
-   ![Open SEMIS: reference image 3](SEMISimages/03_open_semis.png)
+   ![Open SEMIS: reference image 3](SEMISimages/03_open_semis.png){ width=50% }
 
 2. Search for **SEMIS** in the search bar, or locate it in the list of applications.
 3. Click **SEMIS** to open the app.
 
-![Open SEMIS: reference image 4](SEMISimages/04_open_semis.png)
+   ![Open SEMIS: reference image 4](SEMISimages/04_open_semis.png) { width=50% }
 
 ## Student data entry { #semis_web_student_data_entry }
 
@@ -66,7 +66,7 @@ The student program contains five modules:
 | Final Result | Record academic outcomes and promote selected learners to the next grade. |
 | Transfer | Move learners between schools while retaining their history; the receiving school reviews the transfer. |
 
-![Student data entry: reference image 5](SEMISimages/05_student_data_entry.png)
+![Student data entry: reference image 5](SEMISimages/05_student_data_entry.png){ width=50% }
 
 ### Enrollment { #semis_web_student_enrollment }
 
@@ -85,11 +85,11 @@ To view the learners in a class:
 1. Select the correct **Academic Year**.
 2. Select the **School**, **Grade**, and **Section** or class.
 
-   ![Search for an existing student: reference image 6](SEMISimages/06_search_for_an_existing_student.png)
+   ![Search for an existing student: reference image 6](SEMISimages/06_search_for_an_existing_student.png){ width=50% }
 
 3. Review the list of students in the selected class.
 
-![Search for an existing student: reference image 7](SEMISimages/07_search_for_an_existing_student.png)
+   ![Search for an existing student: reference image 7](SEMISimages/07_search_for_an_existing_student.png){ width=50% }
 
 To search for a learner:
 
@@ -98,11 +98,11 @@ To search for a learner:
 3. Review the matching learners.
 4. Use the action in the learner's row to open their enrollment history. Review the schools and academic years already recorded.
 
-![Search for an existing student: reference image 8](SEMISimages/08_search_for_an_existing_student.png)
+   ![Search for an existing student: reference image 8](SEMISimages/08_search_for_an_existing_student.png){ width=50% }
 
-![Search for an existing student: reference image 9](SEMISimages/09_search_for_an_existing_student.png)
+   ![Search for an existing student: reference image 9](SEMISimages/09_search_for_an_existing_student.png){ width=50% }
 
-![Search for an existing student: reference image 10](SEMISimages/10_search_for_an_existing_student.png)
+   ![Search for an existing student: reference image 10](SEMISimages/10_search_for_an_existing_student.png){ width=50% }
 
 If the learner exists but has no enrollment for the selected academic year, use the available enrollment action for that existing record. Do not create a second learner record. If no existing learner record is found, follow [Register a new student](#semis_web_new_student).
 
