@@ -14,4 +14,4 @@
 
 ## Metadata reference
 
-- [Version 2.1.0]()
+- [Version 2.1.0](./SEMIS_Student_and_Staff_Metadata_Reference.xls)
