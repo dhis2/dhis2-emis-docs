@@ -217,7 +217,7 @@ School terms divide the academic year into teaching or assessment periods. Confi
 4. Save
 5. Repeat for the remaining terms and review the complete list.
 
-> **Important** :
+> **Important**: 
 > Terms must fall within the academic year dates and must not overlap. Include all required terms in each academic year.
 
 ### Configure non-school days { #semis_config_configure_non_school_days }
