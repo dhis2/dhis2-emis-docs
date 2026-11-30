@@ -1,4 +1,4 @@
-# SEMIS Design Guide
+# SEMIS (Student and Staff Education Management Information System) Design Guide
 
 ## Introduction
 

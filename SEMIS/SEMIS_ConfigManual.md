@@ -1,4 +1,4 @@
-# SEMIS configuration manual { #semis_configuration }
+# SEMIS (Student and Staff Education Management Information System) Configuration Manual { #semis_configuration }
 
 This manual guides system administrators and implementers through installing the SEMIS web app, preparing access, configuring the school calendar, and mapping student and staff modules to DHIS2 Tracker metadata.
 
