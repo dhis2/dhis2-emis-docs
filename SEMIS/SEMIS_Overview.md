@@ -1,16 +1,16 @@
 # SEMIS (Student and Staff Education Management Information System)
 
-## Release note 
+## Release note
 
-- [Release note](https://github.com/dhis2/dhis2-emis-docs/blob/main/SEMIS/SEMIS_ReleaseNotes.md)
+- [Release note](https://docs.dhis2.org/en/implement/education/semis/release-notes.html)
 
 ## Design
 
-- [Design](https://github.com/dhis2/dhis2-emis-docs/blob/main/SEMIS/SEMIS_Design.md)
+- [Design](https://docs.dhis2.org/en/implement/education/semis/semis-design.html)
 
 ## Installation
 
-- [Installation guide](https://github.com/dhis2/dhis2-emis-docs/blob/main/SEMIS/SEMIS_ConfigManual.md)
+- [Installation guide](https://docs.dhis2.org/en/implement/education/semis/semis-configuartion.html)
 
 ## Metadata reference
 
