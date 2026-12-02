@@ -11,5 +11,5 @@
   - Release Notes: '@github(dhis2/dhis2-emis-docs, SEMIS/SEMIS_ReleaseNotes.md,main)'
   - SEMIS Design: '@github(dhis2/dhis2-emis-docs, SEMIS/SEMIS_Design.md,main)'
   - SEMIS Configuartion: '@github(dhis2/dhis2-emis-docs, SEMIS/SEMIS_ConfigManual.md,main)'
-  - User Guide: '@github(dhis2/dhis2-emis-docs, SEMIS/SEMIS_UserGuide.md,main)'
+  - User Guide: '@github(dhis2/dhis2-emis-docs, SEMIS/Semis_UserGuide.md,main)'
   
