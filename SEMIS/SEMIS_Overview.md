@@ -14,4 +14,4 @@
 
 ## Metadata reference
 
-- [Version 2.1.0](https://github.com/dhis2/dhis2-emis-docs/blob/main/SEMIS/SEMIS_Student_and_Staff_Metadata_Reference.xlsx)
+- [Download the SEMIS Student and Staff Metadata Reference – Version 2.1.0 (Excel)](https://github.com/dhis2/dhis2-emis-docs/raw/refs/heads/main/SEMIS/SEMIS_Student_and_Staff_Metadata_Reference.xlsx)
