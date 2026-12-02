@@ -1,4 +1,4 @@
-# SEMIS end-user manual: individual Tracker data capture (web) { #semis_web_user_manual }
+# SEMIS end-user manual: individual Tracker data capture (web) {#semis_web_user_manual}
 
 **SEMIS version:** 2.1.0
 
